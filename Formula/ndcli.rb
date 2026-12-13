@@ -5,13 +5,13 @@
 class Ndcli < Formula
   desc "NetDefense CLI tool"
   homepage "https://github.com/netdefense-io/NDCLI"
-  version "1.53.1"
+  version "1.54.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.53.1/ndcli_1.53.1_darwin_amd64.tar.gz"
-      sha256 "ba75fb1e4a19655679fde03efece6afdc7939231442c01d91a9c9c05c19efc8f"
+      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.0/ndcli_1.54.0_darwin_amd64.tar.gz"
+      sha256 "da3628fa41b2aa6cbeac632d4e12773d921fc5d41f341a41a72bb24b0aca553d"
 
       define_method(:install) do
         bin.install "ndcli"
@@ -22,8 +22,8 @@ class Ndcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.53.1/ndcli_1.53.1_darwin_arm64.tar.gz"
-      sha256 "a6a13c96ac0f88a20de8d65af9abf4b9168237df622bae71239303c39170b228"
+      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.0/ndcli_1.54.0_darwin_arm64.tar.gz"
+      sha256 "dd2ffb1457e837018a3c654286fb3712a222d717b41afdbd43e0620c6b9c153a"
 
       define_method(:install) do
         bin.install "ndcli"
@@ -37,8 +37,8 @@ class Ndcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.53.1/ndcli_1.53.1_linux_amd64.tar.gz"
-      sha256 "9168124e81f7fa1579abb88708a086bb4ed1848436d1802c4785a58871c6f867"
+      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.0/ndcli_1.54.0_linux_amd64.tar.gz"
+      sha256 "14afd4c4d45420a40784f8120df58904f2361498c746278489a145aa4a916a7a"
       define_method(:install) do
         bin.install "ndcli"
         bin.install "netdefense-mcp"
@@ -48,8 +48,8 @@ class Ndcli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.53.1/ndcli_1.53.1_linux_arm64.tar.gz"
-      sha256 "2543f1158b389d1dd39971fac762b0c8d35a1c4d31d82ac230a642357d51501c"
+      url "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.0/ndcli_1.54.0_linux_arm64.tar.gz"
+      sha256 "3c0981f1dd3bcb7c87d57cb545fc2326dd24a5b92f29f62ed061c1b7cc4a9dac"
       define_method(:install) do
         bin.install "ndcli"
         bin.install "netdefense-mcp"
